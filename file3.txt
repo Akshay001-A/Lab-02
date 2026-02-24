@@ -2,6 +2,10 @@ This is file 3
 
 
 branch   Akshay
+<<<<<<< HEAD
 
 
 Charan
+=======
+  IT was a pretty day 
+>>>>>>> Akash
